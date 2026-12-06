@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // so what it backs up is an empty schema and a dream. One line, no
 // newline: the gate reads a single spoken line, so refuse anything else.
 const ENTRY =
-  "The backup's fine — it's from before the company existed, so it backs up an empty schema and a dream.";
+  "The backup's fine \u2014 it's from before the company existed, so it backs up an empty schema and a dream.";
 
 function charCount(text: string): number {
   return [...text].length;
